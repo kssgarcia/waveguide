@@ -29,7 +29,7 @@
   "tests_passed": 90,
   "latex_issues": [],
   "pdf_sha256": "37c40d425eafec53a12c7c9ac8ef0aa5a2b3abf9468fc3e371842e7105a167ad",
-  "manuscript_sha256": "518dc038b6c70be21149c002372e7f66c71b453486699fe30cc8138ef6985ca4",
+  "manuscript_sha256": "4937781177f8cc6f85c17562a7f04cc900f7cf317a5d2d5292243e65bc8d5207",
   "submission_ready": false,
   "unresolved_claims": "bounded in manuscript and evidenceaudit; not passed off as proven",
   "human_approval": "pending; not invented",
@@ -44,5 +44,11 @@
     "visual_check": "both figures inspected; absent-height epsilon axis kept nonnegative; no absent curve in combined legend",
     "latex": "success; no warning or overfull",
     "theory": "Dashed positive-leading-coefficient predictions added; threshold dotted; 1250 theoretical samples from5heights verified against dispersion identity."
+  },
+  "terminology_revision": {
+    "status": "source updated; equations/data unchanged",
+    "local_check": "pdflatex draftmode passes",
+    "integrated_compiler": "external figure files unavailable",
+    "existing_pdf": "not regenerated after terminology edit"
   }
 }
